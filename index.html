@@ -39,7 +39,7 @@
   "genre": "放置ゲーム",
   "gamePlatform": ["Windows", "macOS", "Android"],
   "operatingSystem": ["Windows 64bit", "macOS 11以降（Intel・テスト版）", "macOS 13以降（Appleシリコン・テスト版）", "Android 8.0以降（テスト版）"],
-  "softwareVersion": "1.0.1",
+  "softwareVersion": "1.0.3",
   "image": "https://alphachan-git.github.io/night-post-office/assets/night-post-office-card.png",
   "screenshot": "https://alphachan-git.github.io/night-post-office/assets/office.webp",
   "downloadUrl": [
@@ -51,7 +51,7 @@
 </script>
 
 <link rel="stylesheet" href="style.css?v=qa101">
-<script src="site.js?v=android101" defer></script>
+<script src="site.js?v=diary103" defer></script>
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -116,7 +116,7 @@
 <details name="step"><summary><em>03</em>届いた手紙を読む</summary>
 <p>休憩中にアルのそばに「！」が出たら、アルをクリックして手紙を読みます。読み終えると、手紙の内容についてアルと話せます。本編は全6章で手紙は40通、クリア後の「港の便り」は96通です。</p></details>
 <details name="step"><summary><em>04</em>局内売店で道具を買う</summary>
-<p>画面右下の仕事印か買い物かごをクリックすると、局内売店が開きます。仕分けで集めた仕事印を使って、仕分け・打鍵・船積みの道具をそれぞれ30段まで強化できます。一度に買えるのは最大10段分です。クリア後は段数の上限がなくなります。</p></details>
+<p>画面右下の仕事印か買い物かごをクリックすると、局内売店が開きます。仕分けで集めた仕事印を使って、仕分け・入力（Androidでは集中）・船積みの道具をそれぞれ30段まで強化できます。一度に買えるのは最大10段分です。クリア後は段数の上限がなくなります。</p></details>
 </div>
 </div>
 </section>
@@ -131,7 +131,7 @@
 <section id="download" aria-labelledby="download-title">
 <div class="wrap">
 <p class="label">DOWNLOAD</p><h2 id="download-title">ダウンロード</h2>
-<p class="version">夜の郵便局　v1.0.1</p>
+<p class="version">夜の郵便局　v1.0.3</p>
 <p class="install upgrade">Windows・Macのv1.0をお使いの方は、今回だけ新しい版をダウンロードしてください。セーブデータはそのまま引き継げます。</p>
 <div class="downloads">
 <section id="windows" tabindex="-1" aria-label="Windows版">
@@ -153,14 +153,16 @@
 </section>
 </div>
 <div class="info">
-<a class="faq-link" href="#faq">キーボード連動や自動更新について（Q&amp;A）<span aria-hidden="true">↓</span></a>
+<a class="faq-link" href="#faq">キー入力・クリック連動や自動更新について（Q&amp;A）<span aria-hidden="true">↓</span></a>
 <details><summary>更新履歴</summary>
+<p>v1.0.3　日記に貼ったメモを開いて「編集」から書き直せるようになりました。日付と貼った位置はそのままです。</p>
+<p>v1.0.3　Windows・Macではキー入力と左右のクリックを合算して仕分けます。以前のキーボード連動の設定を引き継ぎます。</p>
 <p>v1.0.1　Android テスト版を追加しました。</p>
 <p>v1.0.1　Windows版とmacOS テスト版に自動更新を追加しました。</p>
 <p>v1.0　全6章の会話を見直し、手紙を読んでから主人公が状況を理解するまでの流れを調整しました。</p>
 <p>前回の更新　全6章で、手紙を読んだあとの会話を追加・調整しました。局内売店の道具は各30段まで、クリア後は上限なく強化できます。最大10段分のまとめ買いに対応し、手紙が届く間隔と船積みも調整しました。</p>
 <p>以前の更新　macOS テスト版を追加し、「仕事手帖」を「局内売店」に変更しました。</p>
-<a id="releases" href="https://github.com/AlphaChan-Git/night-post-office/releases/tag/v1.0.1">GitHub Releases で見る ↗</a></details>
+<a id="releases" href="https://github.com/AlphaChan-Git/night-post-office/releases/tag/v1.0.3">GitHub Releases で見る ↗</a></details>
 <details><summary>クレジット</summary><p>企画・制作　Alpha Chan<br>ゲームエンジン　Godot Engine<br>サイト書体　<a href="assets/DotGothic16-OFL.txt">DotGothic16 / SIL Open Font License</a><br>波の音　<a href="https://freesound.org/people/dan.pugsley/sounds/457956/">Waves lapping on rocks</a> / dan.pugsley（CC0・編集）<br>ゲームの紙の音　<a href="https://opengameart.org/content/paper-pages-sounds">Paper Pages Sounds</a> / Vinrax（<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>・編集）</p></details>
 </div></div>
 </section>
@@ -183,9 +185,9 @@
 <p>仕分け机の「読み返す」から、読みたい手紙を選べます。Windows・Macでは、局内で <kbd>L</kbd> キーを押しても一覧が開きます。</p>
 </details>
 <details>
-<summary>キーボード連動で何を数えますか？</summary>
-<p>Windows・Macではキーを押した回数を数え、仕分けに反映します。入力した文字やキーの履歴は保存しません。連動がオンの間は、休憩中や一時停止中もほかのアプリでの打鍵を数えます。</p>
-<p>初回起動時にオン・オフを選べます。あとから「郵便局の設定」の「キー入力と仕分けを連動」で変更できます。</p>
+<summary>キー入力・クリック連動で何を数えますか？</summary>
+<p>Windows・Macでは、キー入力とマウスの左右クリックを合算して仕分けます。オンにすると、ゲーム起動中は休憩中や一時停止中も、ほかのアプリでの操作を数えます。マウスの移動やスクロールは含みません。入力した文字やクリック位置は保存しません。</p>
+<p>初回起動時にオン・オフを選べます。あとから「郵便局の設定」の「キー入力・クリック連動」で変更できます。</p>
 <p>Android版はキーボードを使わず、集中タイマーの経過時間に応じて仕分けが進みます。</p>
 </details>
 </div>
@@ -197,7 +199,7 @@
 </details>
 <details>
 <summary>PCのセーブデータの保存先は？</summary>
-<p>セーブデータ、メモ、日記は自動で保存されます。下のパスをコピーして保存先を開けます。</p>
+<p>セーブデータとメモの下書きは自動で保存されます。日記に貼ったメモを書き直したときは「保存」を押してください。下のパスをコピーして保存先を開けます。</p>
 <p><strong>Windows</strong><br>エクスプローラーのアドレス欄に貼り付けて、Enterキーを押します。<code>%APPDATA%\NightPostOffice</code></p>
 <p><strong>Mac</strong><br>FinderでShift＋Command＋Gを押し、貼り付けてReturnキーを押します。<code>~/Library/Application Support/NightPostOffice</code></p>
 </details>
