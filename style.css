@@ -61,6 +61,7 @@ h2{font:normal clamp(30px,3vw,50px)/1.45 Dot,monospace;letter-spacing:.12em;marg
 .pier{position:absolute;width:58%;top:50%;right:-11%;transform:translateY(-26%)}
 .story-copy{max-width:min(49%,26em);font:500 clamp(16px,1.19vw,20px)/2.15 var(--serif);position:relative;z-index:1;text-shadow:0 1px 5px #000}
 .story-copy p+p{margin-top:1.6em}
+.game-intro{max-width:43em;margin:-.7em 0 2.5em;color:#e1e9fd;line-height:2;font-size:clamp(15px,1.12vw,18px)}
 .how{display:grid;grid-template-columns:54% 40%;gap:6%;align-items:center}
 .media{position:relative;box-shadow:0 18px 68px #0005;aspect-ratio:1100/720;background:#06133b;outline:1px solid #e2c89c55;outline-offset:6px}
 .media img,.media video{width:100%}
