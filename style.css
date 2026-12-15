@@ -97,7 +97,21 @@ details p{padding:0 0 24px}
 .install{text-align:left}
 .info{max-width:690px;text-align:left;margin:65px auto 0;border-top:1px solid var(--line)}
 .info summary{font-size:16px}
-.info a{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+.info a,.faq-groups a{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+.info .faq-link{display:flex;align-items:center;justify-content:space-between;gap:1em;padding:1.2em 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:16px}
+.faq-link:hover,.faq-groups a:hover{color:var(--cream)}
+#faq{border-top:1px solid var(--line)}
+.faq-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3em 6%}
+.faq-groups h3{font:400 clamp(19px,1.6vw,24px)/1.5 Dot,monospace;letter-spacing:.08em;color:var(--gold);margin:0;padding:0 0 .85em;border-bottom:1px solid var(--line)}
+.faq-groups summary{gap:.85em;font-size:clamp(15px,1.12vw,17px);letter-spacing:.035em;line-height:1.8;text-wrap:pretty}
+.faq-groups summary:before{content:"Q";font:20px/1 Dot,monospace;color:var(--gold)}
+.faq-groups summary:after{flex:none}
+.faq-groups summary:focus-visible{outline-offset:0}
+.faq-groups p{font-size:clamp(14px,1.05vw,16px);line-height:1.95;padding:0 0 1em;letter-spacing:.035em}
+.faq-groups p:last-child{padding-bottom:1.6em}
+.faq-groups strong{color:var(--cream);font-weight:600}
+.faq-groups code,.faq-groups kbd{font: .95em/1.65 Consolas,monospace;letter-spacing:0;border:1px solid var(--line);border-radius:4px;padding:.15em .4em;color:var(--cream);background:#06173b}
+.faq-groups code{display:block;overflow-wrap:anywhere;user-select:all;margin-top:.5em;padding:.5em .75em}
 #releases{display:inline-block;margin-bottom:22px}
 footer{border-top:1px solid var(--line);padding:28px 6%;gap:12px;font:16px Georgia;color:var(--cream)}
 footer a{margin-left:auto;font:14px Meiryo,sans-serif}
@@ -119,7 +133,9 @@ dialog img{width:100%;aspect-ratio:1100/720}
 .pier{width:52%;right:-12%;top:61%}
 }
 @media(max-width:940px){
-nav{gap:18px}
+nav{gap:14px}
+.faq-groups{grid-template-columns:minmax(0,1fr)}
+#faq{max-width:700px}
 header{padding:20px 4%;font-size:13px}
 .hero{min-height:540px}
 .actions{gap:1.4em .8em;font-size:13px}
@@ -169,6 +185,8 @@ h1{font-size:14.4vw;margin:0 0 3.5vw .105em}
 .version{font-size:12px;letter-spacing:0}
 .install{font-size:13px;letter-spacing:0}
 .install br{display:none}
+.info .faq-link{font-size:14px;letter-spacing:.02em}
+.faq-groups summary{gap:.6em}
 .downloads{max-width:400px;grid-template-columns:1fr;gap:36px}
 #download .button{font-size:clamp(12px,3.65vw,16px)}
 .size{font-size:13px;margin:10px 0}
