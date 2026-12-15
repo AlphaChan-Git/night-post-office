@@ -5,18 +5,18 @@
 <meta name="google-site-verification" content="tPT-WZ-pPvSQ5OH-J0D-v1kQNpr1hmLkDNa4OJ3-kTg" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>夜の郵便局 公式サイト｜集中タイマー付きの作業用ゲーム</title>
-<meta name="description" content="『夜の郵便局』は、集中タイマー付きの作業用放置ゲームです。作業中は郵便局員のアルが手紙を仕分けます。休憩に入ると、届いた手紙を読めます。Windows版とmacOS テスト版を配布しています。">
+<meta name="description" content="『夜の郵便局』は、集中タイマー付きの作業用放置ゲームです。作業中は郵便局員のアルが手紙を仕分けます。休憩に入ると、届いた手紙を読めます。Windows版、macOS・Androidのテスト版を配布しています。">
 <link rel="canonical" href="https://alphachan-git.github.io/night-post-office/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="夜の郵便局 ｜ Alpha Chan">
-<meta name="twitter:description" content="集中タイマー付きの作業用ゲーム。Windows版とmacOS テスト版を配布しています。">
+<meta name="twitter:description" content="集中タイマー付きの作業用ゲーム。Windows版、macOS・Androidのテスト版を配布しています。">
 <meta name="twitter:image" content="https://alphachan-git.github.io/night-post-office/assets/night-post-office-card.png">
 <meta name="twitter:image:alt" content="『夜の郵便局』のタイトルと、月夜の海を進む郵便船。手前の桟橋に月の切手を貼った封筒が置かれている。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:url" content="https://alphachan-git.github.io/night-post-office/">
 <meta property="og:title" content="夜の郵便局 ｜ Alpha Chan">
-<meta property="og:description" content="集中タイマー付きの作業用ゲーム。Windows版とmacOS テスト版を配布しています。">
+<meta property="og:description" content="集中タイマー付きの作業用ゲーム。Windows版、macOS・Androidのテスト版を配布しています。">
 <meta property="og:image" content="https://alphachan-git.github.io/night-post-office/assets/night-post-office-card.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1774">
@@ -37,20 +37,21 @@
   "description": "集中タイマー付きの作業用放置ゲーム。作業中は郵便局員のアルが手紙を仕分けます。港や島の人たちから届く手紙を読むと、全6章の物語が進みます。",
   "applicationCategory": "GameApplication",
   "genre": "放置ゲーム",
-  "gamePlatform": ["Windows", "macOS"],
-  "operatingSystem": ["Windows 64bit", "macOS 11以降（Intel・テスト版）", "macOS 13以降（Appleシリコン・テスト版）"],
+  "gamePlatform": ["Windows", "macOS", "Android"],
+  "operatingSystem": ["Windows 64bit", "macOS 11以降（Intel・テスト版）", "macOS 13以降（Appleシリコン・テスト版）", "Android 8.0以降（テスト版）"],
   "softwareVersion": "1.0.1",
   "image": "https://alphachan-git.github.io/night-post-office/assets/night-post-office-card.png",
   "screenshot": "https://alphachan-git.github.io/night-post-office/assets/office.webp",
   "downloadUrl": [
     "https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Windows.zip",
-    "https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-macOS-Test.zip"
+    "https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-macOS-Test.zip",
+    "https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Android.apk"
   ]
 }
 </script>
 
-<link rel="stylesheet" href="style.css?v=platforms">
-<script src="site.js?v=shop" defer></script>
+<link rel="stylesheet" href="style.css?v=android101">
+<script src="site.js?v=android101" defer></script>
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -80,6 +81,7 @@
 <div class="actions">
 <a class="button" href="#windows"><svg aria-hidden="true"><use href="#dl"/></svg><span>Windows版<small>ダウンロード</small></span></a>
 <a class="button" href="#macos"><svg aria-hidden="true"><use href="#dl"/></svg><span>macOS テスト版<small>ダウンロード</small></span></a>
+<a class="button" href="#android"><svg aria-hidden="true"><use href="#dl"/></svg><span>Android テスト版<small>ダウンロード</small></span></a>
 <button id="watch"><span><svg><use href="#play"/></svg></span>映像を見る</button>
 </div>
 </div>
@@ -130,7 +132,7 @@
 <div class="wrap">
 <p class="label">DOWNLOAD</p><h2 id="download-title">ダウンロード</h2>
 <p class="version">夜の郵便局　v1.0.1</p>
-<p class="install">v1.0をお使いの方は、今回だけ新しい版をダウンロードしてください。セーブデータはそのまま引き継げます。</p>
+<p class="install upgrade">Windows・Macのv1.0をお使いの方は、今回だけ新しい版をダウンロードしてください。セーブデータはそのまま引き継げます。</p>
 <div class="downloads">
 <section id="windows" tabindex="-1" aria-label="Windows版">
 <a class="button download" data-os="windows" href="https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Windows.zip"><svg><use href="#win"/></svg>Windows版をダウンロード</a>
@@ -143,11 +145,18 @@
 <p class="install">ZIPを展開し、「夜の郵便局.app」を「アプリケーション」に移して開きます。初回起動の手順は同梱の「はじめに.txt」をご覧ください。</p>
 <p class="install">IntelはmacOS 11以降、AppleシリコンはmacOS 13以降が対象です。アドホック署名済みで、Appleの公証は受けていません。</p>
 </section>
+<section id="android" tabindex="-1" aria-label="Android テスト版">
+<a class="button download" data-os="android" href="https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Android.apk"><svg aria-hidden="true"><use href="#dl"/></svg>Android テスト版をダウンロード</a>
+<p class="size">Android 8.0以降　·　APK 約184 MB</p>
+<p class="install">縦画面のテスト版です。Android実機での動作は未確認です。</p>
+<p class="install">端末でダウンロードしたAPKを開いてください。許可を求められた場合は、配布元を確認してから、使用したブラウザの「この提供元のアプリを許可」をオンにします。インストール後にオフに戻せます。</p>
+</section>
 </div>
 <div class="info">
-<details><summary>自動更新について</summary><p>v1.0.1から、起動時に新しいバージョンを確認します。ダウンロードと署名の確認が終わると、ゲームを閉じたときに更新します。アプリは書き込み可能な場所に置いてください。自動更新は設定でオフにできます。</p></details>
-<details><summary>キーボード連動について</summary><p>キーボード連動をオンにすると、キーを押した回数に応じて手紙の仕分けが進みます。ゲームの起動中は、休憩中や一時停止中もほかのアプリでの打鍵を数えます。入力した文字やキーの履歴は保存しません。初回起動時にオン・オフを選べます。あとから設定で変更することもできます。</p></details>
+<details><summary>自動更新について</summary><p>Windows・Macでは、起動時に新しいバージョンを確認します。ダウンロードと署名の確認が終わると、ゲームを閉じたときに更新します。アプリは書き込み可能な場所に置いてください。</p><p>Android版は起動時に更新を確認し、従量制でない回線で新しい版をダウンロードします。設定に「更新をインストール」が表示されたら、タップしてAndroidの確認画面に進んでください。</p><p>自動更新は各版の設定でオフにできます。</p></details>
+<details><summary>キーボード連動について（Windows・Mac）</summary><p>キーボード連動をオンにすると、キーを押した回数に応じて手紙の仕分けが進みます。ゲームの起動中は、休憩中や一時停止中もほかのアプリでの打鍵を数えます。入力した文字やキーの履歴は保存しません。初回起動時にオン・オフを選べます。あとから設定で変更することもできます。</p><p>Android版では、打鍵数の代わりに集中タイマーの経過時間に応じて仕分けが進みます。</p></details>
 <details><summary>更新履歴</summary>
+<p>v1.0.1　Android テスト版を追加しました。</p>
 <p>v1.0.1　Windows版とmacOS テスト版に自動更新を追加しました。</p>
 <p>v1.0　全6章の会話を見直し、手紙を読んでから主人公が状況を理解するまでの流れを調整しました。</p>
 <p>前回の更新　全6章で、手紙を読んだあとの会話を追加・調整しました。局内売店の道具は各30段まで、クリア後は上限なく強化できます。最大10段分のまとめ買いに対応し、手紙が届く間隔と船積みも調整しました。</p>

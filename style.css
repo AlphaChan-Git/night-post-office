@@ -45,7 +45,7 @@ h1 span{font-size:.77em;vertical-align:.075em;margin:0 .04em}
 .button svg{width:1.2em;height:1.2em}
 .actions .button{padding:.75em .4em;gap:.6em;white-space:nowrap;letter-spacing:.04em}
 .actions small{display:block;font-size:.8em;letter-spacing:.08em;font-weight:500}
-#watch{grid-column:1/-1;justify-self:center;gap:.8em;white-space:nowrap;letter-spacing:.12em}
+#watch{grid-column:auto;justify-self:center;gap:.8em;white-space:nowrap;letter-spacing:.12em}
 #watch span{display:grid;place-items:center;width:2.6em;height:2.6em;border:1px solid;border-radius:50%;background:#030f3c42}
 #watch svg{width:1.15em;height:1.15em}
 .scroll{position:absolute;bottom:3.8%;left:50%;transform:translateX(-50%);font:12px Dot,monospace;letter-spacing:.32em;display:grid;justify-items:center;gap:10px;text-shadow:0 1px 4px #000}
@@ -86,7 +86,9 @@ details p{padding:0 0 24px}
 #download .label:after{content:"✦";font:15px Georgia}
 #download h2{margin-bottom:.7em}
 .version{color:#e1e9fd;font-size:15px}
-.downloads{max-width:840px;margin:34px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5%}
+.downloads{max-width:1150px;margin:34px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.6%}
+#download .upgrade{text-align:center;margin:1em auto 0;text-wrap:balance}
+@media(max-width:1050px){.downloads{max-width:480px;grid-template-columns:1fr;gap:36px}}
 .downloads section{scroll-margin-top:clamp(40px,19vh,180px);border-radius:4px}
 .downloads section:target{outline:1px solid var(--gold);outline-offset:12px}
 .install+.install{margin-top:.75em}
@@ -181,7 +183,7 @@ footer a{font-size:12px}
 }
 @media(max-width:370px){
 .brand{font-size:16px}
-.actions .button{gap:.35em;letter-spacing:0}
+.actions .button{gap:.35em;letter-spacing:0}.actions .button svg{display:none}
 }
 @media(prefers-reduced-motion:reduce){
 :root{scroll-behavior:auto}
