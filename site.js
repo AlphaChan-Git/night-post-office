@@ -3,26 +3,11 @@ const one = selector => document.querySelector(selector);
 const all = selector => [...document.querySelectorAll(selector)];
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 
-// Standard project Pages URL: https://owner.github.io/repository/
-const repository = ''; // Custom domain: set to 'owner/repository'.
-const owner = location.hostname.match(/^([\w-]+)\.github\.io$/i)?.[1];
-const project = location.pathname.split('/')[1];
-const repo = repository || (owner && (owner + '/' + (project && project !== 'index.html' ? project : location.hostname)));
-const local = location.protocol === 'file:' || ['localhost','127.0.0.1'].includes(location.hostname);
-if (repo && /^[\w.-]+\/[\w.-]+$/.test(repo)) {
-  const releases = one('#releases');
-  releases.href = 'https://github.com/' + repo + '/releases';
-  releases.hidden = false;
-}
-for (const link of all('.download')) {
-  if (local) {
-    link.href = '../夜の郵便局 v1.0.zip';
-    link.download = '夜の郵便局 v1.0.zip';
-  } else if (!one('#releases').hidden) {
-    link.href = one('#releases').href + '/latest/download/NightPostOffice-Windows.zip';
-  } else if (link.closest('#download')) {
-    link.removeAttribute('href');
-    link.textContent = '配布準備中';
+if (location.protocol === 'file:' || ['localhost','127.0.0.1'].includes(location.hostname)) {
+  for (const link of all('.download')) {
+    const file = link.dataset.os === 'macos' ? '夜の郵便局 v1.0 macOS テスト版.zip' : '夜の郵便局 v1.0.zip';
+    link.href = '../' + file;
+    link.download = file;
   }
 }
 
@@ -115,8 +100,8 @@ steps.forEach((step,i) => {
     shift.hidden = pause.hidden = i !== 0;
     still.hidden = i === 0;
     if (i) {
-      still.src = i === 1 ? 'assets/chart.webp' : 'assets/letter.webp';
-      still.alt = i === 1 ? '海図に広がる航路' : '岬の灯台守から届いた最初の手紙';
+      still.src = ['','assets/chart.webp','assets/letter.webp','assets/shop.png'][i];
+      still.alt = ['','海図に広がる航路','岬の灯台守から届いた最初の手紙','局内売店の道具一覧と必要な仕事印'][i];
     }
     playShift();
   };

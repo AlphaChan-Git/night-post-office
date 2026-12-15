@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>夜の郵便局 ｜ Alpha Chan</title>
-<meta name="description" content="『夜の郵便局』は、集中タイマー付きのWindows用ゲームです。集中タイマーが動いている間は、郵便局員のアルが手紙を仕分けます。新着の手紙は休憩に入るとお知らせします。">
+<meta name="description" content="『夜の郵便局』は集中タイマー付きの作業用ゲームです。作業中は郵便局員のアルが手紙を仕分けます。Windows版とmacOS テスト版をダウンロードできます。">
 <meta name="theme-color" content="#041039">
 <link rel="icon" href="assets/cat.svg">
 
-<link rel="stylesheet" href="style.css">
-<script src="site.js" defer></script>
+<link rel="stylesheet" href="style.css?v=shop">
+<script src="site.js?v=shop" defer></script>
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -37,7 +37,7 @@
 <h1 id="title">夜<span>の</span>郵便局</h1>
 <div class="english" lang="en"><i></i>NIGHT POST OFFICE<i></i></div>
 <div class="actions">
-<a class="button download" href="#download"><svg><use href="#win"/></svg>Windows版をダウンロード</a>
+<a class="button platforms" href="#download"><svg><use href="#dl"/></svg><span>ダウンロード<small>Windows / macOS テスト版</small></span></a>
 <button id="watch"><span><svg><use href="#play"/></svg></span>映像を見る</button>
 </div>
 </div>
@@ -70,6 +70,8 @@
 <p>仕分け机で宛先ごとに手紙を束ね、船に載せます。船の行き先は壁の海図で確認できます。配達先から届いた絵はがきも、ここで見られます。</p></details>
 <details name="step"><summary><em>03</em>届いた手紙を読む</summary>
 <p>集中中は新着のお知らせが出ません。休憩に入ると、未読の手紙があればアルのそばに「！」が出ます。アルをクリックすると手紙が開きます。本編は全6章で手紙は40通、クリア後の「港の便り」は96通です。</p></details>
+<details name="step"><summary><em>04</em>局内売店で道具を買う</summary>
+<p>手紙を160通仕分けるごとに、仕事印が1つもらえます。画面右下の仕事印か買い物かごをクリックすると、局内売店が開きます。仕事印を使って、仕分けや打鍵、船積みの道具を買えます。</p></details>
 </div>
 </div>
 </section>
@@ -84,12 +86,22 @@
 <section id="download" aria-labelledby="download-title">
 <div class="wrap">
 <p class="label">DOWNLOAD</p><h2 id="download-title">ダウンロード</h2>
-<p class="version">夜の郵便局　v1.0　｜　Windows 64bit　｜　ZIP 約145 MB</p>
-<a class="button download" href="#download"><svg><use href="#dl"/></svg>Windows版をダウンロード</a>
-<p class="install">ZIPファイルを「すべて展開」してから、<br>フォルダー内の「夜の郵便局.exe」を開いてください。</p>
+<p class="version">夜の郵便局　v1.0</p>
+<div class="downloads">
+<section aria-label="Windows版">
+<a class="button download" data-os="windows" href="https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Windows.zip"><svg><use href="#win"/></svg>Windows版をダウンロード</a>
+<p class="size">Windows 64bit　·　ZIP 約144 MB</p>
+<p class="install">ZIPファイルを右クリックして「すべて展開」を選び、フォルダー内の「夜の郵便局.exe」を開いてください。</p>
+</section>
+<section aria-label="macOS テスト版">
+<a class="button download" data-os="macos" href="https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-macOS-Test.zip"><svg><use href="#dl"/></svg>macOS テスト版をダウンロード</a>
+<p class="size">macOS テスト版　·　ZIP 約167 MB</p>
+<p class="install">IntelはmacOS 11以降、AppleシリコンはmacOS 13以降が対象です。アドホック署名済みで、Appleの公証は受けていません。初回起動の手順は同梱の「はじめに.txt」をご覧ください。</p>
+</section>
+</div>
 <div class="info">
 <details><summary>キーボード連動について</summary><p>キーボード連動をオンにすると、キーを押した回数に応じて手紙の仕分けが進みます。ゲームの起動中は、休憩中や一時停止中もほかのアプリでの打鍵を数えます。入力した文字やキーの履歴は保存しません。初回起動時にオン・オフを選べます。あとから設定で変更することもできます。</p></details>
-<details><summary>更新履歴</summary><p>v1.0　Windows版の初版。集中タイマー、仕分け、メモと日記、海図、全6章の物語と「港の便り」を収録。</p><a id="releases" hidden>GitHub Releases で見る ↗</a></details>
+<details><summary>更新履歴</summary><p>v1.0　Windows版を更新し、macOS テスト版を追加しました。「仕事手帖」を「局内売店」に変更しました。画面右下の仕事印か買い物かごから直接開けます。</p><a id="releases" href="https://github.com/AlphaChan-Git/night-post-office/releases/tag/v1.0">GitHub Releases で見る ↗</a></details>
 <details><summary>クレジット</summary><p>企画・制作　Alpha Chan<br>ゲームエンジン　Godot Engine<br>サイト書体　<a href="assets/DotGothic16-OFL.txt">DotGothic16 / SIL Open Font License</a><br>波の音　<a href="https://freesound.org/people/dan.pugsley/sounds/457956/">Waves lapping on rocks</a> / dan.pugsley（CC0・編集）<br>ゲームの紙の音　<a href="https://opengameart.org/content/paper-pages-sounds">Paper Pages Sounds</a> / Vinrax（<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>・編集）</p></details>
 </div></div>
 </section>
