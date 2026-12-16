@@ -5,7 +5,7 @@ const motion = matchMedia('(prefers-reduced-motion: reduce)');
 
 if (location.protocol === 'file:' || ['localhost','127.0.0.1'].includes(location.hostname)) {
   for (const link of all('.download')) {
-    const file = link.dataset.os === 'android' ? '夜の郵便局 v1.0.7 Android テスト版.apk' : link.dataset.os === 'macos' ? '夜の郵便局 v1.0.7 macOS テスト版.zip' : '夜の郵便局 v1.0.7.zip';
+    const file = link.dataset.os === 'android' ? '夜の郵便局 v1.0.8 Android テスト版.apk' : link.dataset.os === 'macos' ? '夜の郵便局 v1.0.8 macOS テスト版.zip' : '夜の郵便局 v1.0.8.zip';
     link.href = '../' + file;
     link.download = file;
   }
