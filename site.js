@@ -9,6 +9,39 @@ if (location.protocol === 'file:' || ['localhost','127.0.0.1'].includes(location
     link.href = '../' + file;
     link.download = file;
   }
+} else if (location.origin === 'https://alphachan-git.github.io' &&
+           location.pathname.startsWith('/night-post-office/') &&
+           !new URLSearchParams(location.search).has('preview') &&
+           navigator.doNotTrack !== '1' && !navigator.globalPrivacyControl) {
+  // Only the native file request is counted. Keep copied URLs unclassified.
+  for (const link of all('.download')) {
+    const fallback = link.href;
+    const key = 'night-post-office:download:' + link.dataset.os;
+    function selectPackage(event) {
+      if (!event.isTrusted || event.defaultPrevented ||
+          event.button !== (event.type === 'auxclick' ? 1 : 0)) return;
+      if (event.detail > 1) {
+        event.preventDefault();
+        return;
+      }
+      let kind;
+      try {
+        if (localStorage.getItem(key) === '1') {
+          kind = 'Repeat';
+        } else {
+          localStorage.setItem(key, '1');
+          if (localStorage.getItem(key) !== '1') return;
+          kind = 'First';
+        }
+      } catch {
+        return; // Storage blocked: use the ordinary Web package.
+      }
+      link.href = fallback.replace('/NightPostOffice-Web-', '/NightPostOffice-' + kind + '-');
+      setTimeout(() => { link.href = fallback; }, 0);
+    }
+    link.addEventListener('click', selectPackage);
+    link.addEventListener('auxclick', selectPackage);
+  }
 }
 
 const menu = one('#menu');

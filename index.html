@@ -43,15 +43,15 @@
   "image": "https://alphachan-git.github.io/night-post-office/assets/night-post-office-card.png",
   "screenshot": "https://alphachan-git.github.io/night-post-office/assets/office.webp",
   "downloadUrl": [
-    "https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Windows.zip",
-    "https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-macOS-Test.zip",
-    "https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Android.apk"
+    "https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Web-Windows.zip",
+    "https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Web-macOS-Test.zip",
+    "https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Web-Android.apk"
   ]
 }
 </script>
 
 <link rel="stylesheet" href="style.css?v=qa101">
-<script src="site.js?v=delta108" defer></script>
+<script src="site.js?v=counts108" defer></script>
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -135,18 +135,18 @@
 <p class="install upgrade">Windows・Macのv1.0をお使いの方は、今回だけ新しい版をダウンロードしてください。セーブデータはそのまま引き継げます。</p>
 <div class="downloads">
 <section id="windows" tabindex="-1" aria-label="Windows版">
-<a class="button download" data-os="windows" href="https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Windows.zip"><svg><use href="#win"/></svg>Windows版をダウンロード</a>
+<a class="button download" referrerpolicy="no-referrer" data-os="windows" href="https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Web-Windows.zip"><svg><use href="#win"/></svg>Windows版をダウンロード</a>
 <p class="size">Windows 64bit　·　ZIP 約176 MB</p>
 <p class="install">ZIPファイルを右クリックして「すべて展開」を選び、フォルダー内の「夜の郵便局.exe」を開いてください。</p>
 </section>
 <section id="macos" tabindex="-1" aria-label="macOS テスト版">
-<a class="button download" data-os="macos" href="https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-macOS-Test.zip"><svg><use href="#dl"/></svg>macOS テスト版をダウンロード</a>
+<a class="button download" referrerpolicy="no-referrer" data-os="macos" href="https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Web-macOS-Test.zip"><svg><use href="#dl"/></svg>macOS テスト版をダウンロード</a>
 <p class="size">macOS テスト版　·　ZIP 約199 MB</p>
 <p class="install">ZIPを展開し、「夜の郵便局.app」を開いてください。案内が出たら「コピーして開く」を選び、次回からは「アプリケーション」内のアプリを開きます。</p>
 <p class="install">IntelはmacOS 11以降、AppleシリコンはmacOS 13以降が対象です。アドホック署名済みで、Appleの公証は受けていません。</p>
 </section>
 <section id="android" tabindex="-1" aria-label="Android テスト版">
-<a class="button download" data-os="android" href="https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Android.apk"><svg aria-hidden="true"><use href="#dl"/></svg>Android テスト版をダウンロード</a>
+<a class="button download" referrerpolicy="no-referrer" data-os="android" href="https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Web-Android.apk"><svg aria-hidden="true"><use href="#dl"/></svg>Android テスト版をダウンロード</a>
 <p class="size">Android 8.0以降　·　APK 約217 MB</p>
 <p class="install">縦画面のテスト版です。Android実機での動作は未確認です。</p>
 <p class="install">端末でダウンロードしたAPKを開いてください。許可を求められた場合は、配布元を確認してから、使用したブラウザの「この提供元のアプリを許可」をオンにします。インストール後にオフに戻せます。</p>
@@ -207,6 +207,11 @@
 <details>
 <summary>v1.0のセーブは引き継げますか？</summary>
 <p>はい。Windows・Macでv1.0をお使いの方は、<a href="#download">ダウンロード欄</a>から同じOSの新版を入手してください。同じパソコンの同じユーザーで起動すれば、セーブデータを移さずに続きから遊べます。</p>
+</details>
+<details>
+<summary>ダウンロード回数はどう集計していますか？</summary>
+<p>初回と再ダウンロードを分けるため、機種ごとにボタンを押したことがあるかだけをブラウザに保存します。個人を識別するIDは発行しません。保存できないときや、追跡拒否の設定を検出したときも、初回と再ダウンロードを区別せずにダウンロードできます。</p>
+<p>集計にはGitHubが公開するファイル別の取得回数を使います。利用人数やインストールの完了は分かりません。サイトの運営基盤については<a href="https://docs.github.com/ja/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pagesのデータ収集</a>をご覧ください。</p>
 </details>
 <details>
 <summary>自動更新はいつ行われますか？</summary>
