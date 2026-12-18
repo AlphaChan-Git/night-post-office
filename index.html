@@ -39,7 +39,7 @@
   "genre": "放置ゲーム",
   "gamePlatform": ["Windows", "macOS", "Android"],
   "operatingSystem": ["Windows 64bit", "macOS 11以降（Intel・テスト版）", "macOS 13以降（Appleシリコン・テスト版）", "Android 8.0以降（テスト版）"],
-  "softwareVersion": "1.0.9",
+  "softwareVersion": "1.0.10",
   "image": "https://alphachan-git.github.io/night-post-office/assets/night-post-office-card.png",
   "screenshot": "https://alphachan-git.github.io/night-post-office/assets/office.webp",
   "downloadUrl": [
@@ -51,7 +51,7 @@
 </script>
 
 <link rel="stylesheet" href="style.css?v=qa101">
-<script src="site.js?v=counts109" defer></script>
+<script src="site.js?v=counts110" defer></script>
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -131,12 +131,12 @@
 <section id="download" aria-labelledby="download-title">
 <div class="wrap">
 <p class="label">DOWNLOAD</p><h2 id="download-title">ダウンロード</h2>
-<p class="version">夜の郵便局　v1.0.9</p>
+<p class="version">夜の郵便局　v1.0.10</p>
 <p class="install upgrade">Windows・Macのv1.0をお使いの方は、今回だけ新しい版をダウンロードしてください。セーブデータはそのまま引き継げます。</p>
 <div class="downloads">
 <section id="windows" tabindex="-1" aria-label="Windows版">
 <a class="button download" referrerpolicy="no-referrer" data-os="windows" href="https://github.com/AlphaChan-Git/night-post-office/releases/latest/download/NightPostOffice-Web-Windows.zip"><svg><use href="#win"/></svg>Windows版をダウンロード</a>
-<p class="size">Windows 64bit　·　ZIP 約176 MB</p>
+<p class="size">Windows 64bit　·　ZIP 約177 MB</p>
 <p class="install">ZIPファイルを右クリックして「すべて展開」を選び、フォルダー内の「夜の郵便局.exe」を開いてください。</p>
 </section>
 <section id="macos" tabindex="-1" aria-label="macOS テスト版">
@@ -155,6 +155,7 @@
 <div class="info">
 <a class="faq-link" href="#faq">キー入力・クリック連動や自動更新について（Q&amp;A）<span aria-hidden="true">↓</span></a>
 <details><summary>更新履歴</summary>
+<p><strong>v1.0.10</strong><br>「港の便り」が届く間隔を調整し、アルとの会話や絵はがきを追加しました。手紙を読んだあとの会話に、ドット絵の小道具が登場します。<br>Windows・Macで、更新後にそのままゲームを再起動できるようになりました。</p>
 <p><strong>v1.0.9</strong><br>海図で手紙を読み返すと、前後のイベントまで再生される不具合を修正しました。手紙を閉じると海図に戻ります。<br>会話や演出も見たいときは、仕分け机の「読み返す」から選べます。</p>
 <p><strong>v1.0.8</strong><br>Windows・Mac・Androidで差分更新に対応しました。v1.0.8以降、対応する更新では変更分だけを取得します。<br>Macで起動時にアプリをコピーできるようになりました。</p>
 <p><strong>v1.0.7</strong><br>タイトルの前に更新の有無をお知らせします。変更点を読んでから、更新するかどうかを選べます。通信に失敗したときは、再試行するか、そのまま遊べます。</p>
@@ -164,7 +165,7 @@
 <p><strong>v1.0.3</strong><br>日記に貼ったメモの編集に対応。<br>PC版でクリック数も仕分けに反映。</p>
 <p><strong>v1.0.1</strong><br>Android テスト版を公開。<br>Windows・Macに自動更新を追加。</p>
 <p><strong>v1.0</strong><br>macOS テスト版を公開。<br>局内売店でまとめ買いに対応。<br>会話、手紙の到着間隔、船積みを調整。</p>
-<a id="releases" href="https://github.com/AlphaChan-Git/night-post-office/releases/tag/v1.0.9">GitHub Releases で見る ↗</a></details>
+<a id="releases" href="https://github.com/AlphaChan-Git/night-post-office/releases/tag/v1.0.10">GitHub Releases で見る ↗</a></details>
 <details><summary>クレジット</summary><p>企画・制作　Alpha Chan<br>ゲームエンジン　Godot Engine<br>サイト書体　<a href="assets/DotGothic16-OFL.txt">DotGothic16 / SIL Open Font License</a><br>波の音　<a href="https://freesound.org/people/dan.pugsley/sounds/457956/">Waves lapping on rocks</a> / dan.pugsley（CC0・編集）<br>ゲームの紙の音　<a href="https://opengameart.org/content/paper-pages-sounds">Paper Pages Sounds</a> / Vinrax（<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>・編集）</p></details>
 </div></div>
 </section>
@@ -219,7 +220,7 @@
 <p>v1.0.7からは、起動時にタイトルの前で更新の有無をお知らせします。新しい版があれば、変更点とダウンロード容量を確認して「更新する」か「あとで」を選べます。「あとで」を選ぶと次回の起動まで更新を見送れます。</p>
 <p>v1.0.8以降は、今のバージョンに対応する差分があれば変更分だけを取得します。差分を適用できなかった場合は、全体版の容量を表示し、取得するかどうかを確認します。</p>
 <p>更新を確認できなかったときは「再試行」で確認し直せます。「タイトルへ」を選ぶと、オフラインでも今の版で遊べます。</p>
-<p><strong>Windows・Mac</strong><br>ダウンロードと署名の確認が終わると、ゲームを閉じたときに更新します。アプリは書き込み可能な場所に置いてください。Macの旧版で「終了時に適用」のまま更新できないときは、Finderで「夜の郵便局.app」だけを「アプリケーション」に移して開き直してください。</p>
+<p><strong>Windows・Mac</strong><br>v1.0.10以降では、ダウンロードと署名の確認が終わったら「更新して再起動」を選べます。旧版からの更新は、ゲームを閉じたときに適用されます。アプリは書き込み可能な場所に置いてください。Macの旧版で「終了時に適用」のまま更新できないときは、Finderで「夜の郵便局.app」だけを「アプリケーション」に移して開き直してください。</p>
 <p><strong>Android</strong><br>Wi-Fiなどの従量制でない回線でダウンロードします。「更新をインストール」をタップし、Androidの確認画面に進んでください。</p>
 <p>v1.0.6以前からの更新は従来の手順です。新しい案内は更新後の起動時に表示されます。</p>
 <p>どの端末でも「郵便局の設定」で自動更新をオフにできます。</p>
